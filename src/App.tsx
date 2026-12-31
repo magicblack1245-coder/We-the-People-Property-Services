@@ -19,8 +19,6 @@ import {
   Send,
   ShieldCheck,
   Sparkles,
-  Star,
-  Trash2,
   Trees,
   Truck,
   Upload,
@@ -288,7 +286,7 @@ function PageLoader() {
   return (
     <div className="page-loader" role="status" aria-label="Loading We the People Property Services">
       <div className="loader-orbit"><span /><span /><span /></div>
-      <img src="/logo.svg" alt="We the People Property Services" />
+      <img src="/brand-logo.png" alt="We the People Property Services" />
       <p>Property care, handled.</p>
     </div>
   );
@@ -307,7 +305,7 @@ function Header({ page, menuOpen, onToggleMenu, onNavigate }: { page: PageKey; m
     <header className="site-header">
       <div className="header-inner container">
         <a className="brand" href="/" onClick={(event) => { event.preventDefault(); onNavigate('/'); }} aria-label="We the People Property Services home">
-          <img src="/logo.svg" alt="We the People Property Services" />
+          <img src="/brand-logo.png" alt="We the People Property Services" />
         </a>
         <nav className={`primary-nav ${menuOpen ? 'primary-nav--open' : ''}`} aria-label="Primary navigation">
           <a className={page === 'home' ? 'active' : ''} href="/" onClick={(event) => { event.preventDefault(); onNavigate('/'); }}>Home</a>
@@ -328,7 +326,7 @@ function Footer({ onNavigate }: { onNavigate: (path: string) => void }) {
   return (
     <footer className="site-footer">
       <div className="container footer-main">
-        <div className="footer-brand"><img src="/logo.svg" alt="We the People Property Services" /><p>Practical property care for Florida homes, businesses, and outdoor spaces.</p><a className="footer-phone" href={PHONE_HREF}><Phone size={16} /> {PHONE}</a></div>
+        <div className="footer-brand"><img src="/brand-logo.png" alt="We the People Property Services" /><p>Practical property care for Florida homes, businesses, and outdoor spaces.</p><a className="footer-phone" href={PHONE_HREF}><Phone size={16} /> {PHONE}</a></div>
         <div className="footer-column"><p className="footer-label">Explore</p><a href="/about" onClick={(event) => go(event, '/about')}>About us</a><a href="/services" onClick={(event) => go(event, '/services')}>All services</a><a href="/gallery" onClick={(event) => go(event, '/gallery')}>Featured work</a><a href="/contact" onClick={(event) => go(event, '/contact')}>Request a quote</a></div>
         <div className="footer-column"><p className="footer-label">Services</p><a href="/services" onClick={(event) => go(event, '/services')}>Landscaping</a><a href="/pressure-washing" onClick={(event) => go(event, '/pressure-washing')}>Pressure washing</a><a href="/junk-removal" onClick={(event) => go(event, '/junk-removal')}>Junk removal</a><a href="/services" onClick={(event) => go(event, '/services')}>Vegetation management</a></div>
         <div className="footer-column"><p className="footer-label">Service area</p><p>All of Florida<br />Residential &amp; commercial</p><a className="social-link" href={FACEBOOK} target="_blank" rel="noopener noreferrer"><Facebook size={17} /> Facebook</a></div>
