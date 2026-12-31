@@ -1,0 +1,8 @@
+{
+  "rewrites": [
+    {
+      "source": "/((?!.*\\.(?:js|css|png|jpe?g|webp|svg|ico|mp4|webm|woff2?)$).*)",
+      "destination": "/"
+    }
+  ]
+}
